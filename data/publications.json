@@ -253,9 +253,7 @@
       "doi": "10.1002/anie.202416057",
       "url": "https://doi.org/10.1002/anie.202416057",
       "note": ""
-    }
-  ],
-  "2024": [
+    },
     {
       "id": "66",
       "title": "Planar Tetracoordinate Silicon in Si<sub>3</sub>Cu<sub>3</sub><sup>-</sup> Cluster",
@@ -267,7 +265,9 @@
       "doi": "10.1002/anie.202415789",
       "url": "https://doi.org/10.1002/anie.202415789",
       "note": ""
-    },
+    }
+  ],
+  "2024": [
     {
       "id": "65",
       "title": "Planar tetracoordinate beryllium in σ-aromatic Li<sub>4</sub>Be and Na<sub>4</sub>Be clusters: A missing member in first-octal row planar tetracoordinate family",

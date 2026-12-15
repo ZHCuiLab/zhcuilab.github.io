@@ -9,11 +9,6 @@
   ],
   "faculty": [
     {
-      "nameZh": "杨一凡",
-      "nameEn": "Yifan Yang",
-      "email": "yifanyang@jlu.edu.cn"
-    },
-    {
       "nameZh": "那广仁",
       "nameEn": "Guang-ren Na",
       "email": "na_guangren@jlu.edu.cn"
@@ -36,6 +31,11 @@
     "2020": [{ "nameZh": "董 雪", "nameEn": "Xue Dong" }]
   },
   "master": {
+    "2026": [
+      { "nameZh": "陈 佳怡", "nameEn": "Jia-ying Chen" },
+      { "nameZh": "耿 文欣", "nameEn": "Wen-xing Geng" },
+      { "nameZh": "朱 雅静", "nameEn": "Ya-jing Zhu" }
+    ],
     "2025": [
       { "nameZh": "于 浩洋", "nameEn": "Hao-yang Yu" },
       { "nameZh": "宋 浩", "nameEn": "Hao Song" }

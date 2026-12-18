@@ -20,6 +20,7 @@
     }
   ],
   "phd": {
+    "2026": [{ "nameZh": "查干 达日", "nameEn": "Dari Chagan" }],
     "2025": [{ "nameZh": "尹 晓涵", "nameEn": "Xiao-han Yin" }],
     "2024": [{ "nameZh": "崔 丽娟", "nameEn": "Li-juan Cui" }],
     "2023": [{ "nameZh": "宋 昊霖", "nameEn": "Hao-lin Song" }],
@@ -32,7 +33,6 @@
   },
   "master": {
     "2026": [
-      { "nameZh": "陈 佳怡", "nameEn": "Jia-ying Chen" },
       { "nameZh": "耿 文欣", "nameEn": "Wen-xing Geng" },
       { "nameZh": "朱 雅静", "nameEn": "Ya-jing Zhu" }
     ],
